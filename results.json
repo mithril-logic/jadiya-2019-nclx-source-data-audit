@@ -1,0 +1,601 @@
+{
+  "public_1m": {
+    "n": 751,
+    "max_abs_error": 5.094590000975785e-07
+  },
+  "behavioral": [
+    {
+      "a": "Fig. 3e",
+      "a_range": "E3:E14",
+      "b": "Fig. 3e",
+      "b_range": "I3:I14",
+      "assay": "Y-maze arm entries",
+      "a_label": "9 mo, Camk2a-tTA",
+      "b_label": "12 mo, Camk2a-tTA",
+      "n": 12,
+      "equal": 12,
+      "values": [
+        7,
+        8,
+        10,
+        14,
+        12,
+        11,
+        14,
+        18,
+        18,
+        14,
+        12,
+        19
+      ]
+    },
+    {
+      "a": "Fig. 2d",
+      "a_range": "A3:A12",
+      "b": "Fig. 3d",
+      "b_range": "A3:A12",
+      "assay": "Y-maze alternation (%)",
+      "a_label": "6 mo, Camk2a-Cre",
+      "b_label": "6 mo, Camk2a-tTA",
+      "n": 10,
+      "equal": 10,
+      "values": [
+        75,
+        68.75,
+        75,
+        76.92308,
+        78.57143,
+        66.66667,
+        68.42105,
+        84.61538,
+        68.42105,
+        75
+      ]
+    },
+    {
+      "a": "Fig. 2d",
+      "a_range": "A3:A12",
+      "b": "Suppl. Fig. 3A",
+      "b_range": "A2:A11",
+      "assay": "Y-maze alternation (%)",
+      "a_label": "6 mo, Camk2a-Cre",
+      "b_label": "Camk2a-tTA",
+      "n": 10,
+      "equal": 10,
+      "values": [
+        75,
+        68.75,
+        75,
+        76.92308,
+        78.57143,
+        66.66667,
+        68.42105,
+        84.61538,
+        68.42105,
+        75
+      ]
+    },
+    {
+      "a": "Fig. 2e",
+      "a_range": "A3:A12",
+      "b": "Suppl. Fig. 3B",
+      "b_range": "A2:A11",
+      "assay": "Y-maze arm entries",
+      "a_label": "6 mo, Camk2a-Cre",
+      "b_label": "Camk2a-tTA",
+      "n": 10,
+      "equal": 10,
+      "values": [
+        12,
+        15,
+        15,
+        30,
+        14,
+        17,
+        17,
+        18,
+        13,
+        14
+      ]
+    },
+    {
+      "a": "Fig. 2e",
+      "a_range": "A15:A22",
+      "b": "Fig. 3e",
+      "b_range": "A3:A10",
+      "assay": "Y-maze arm entries",
+      "a_label": "6 mo, Camk2a-Cre",
+      "b_label": "6 mo, Camk2a-tTA",
+      "n": 8,
+      "equal": 8,
+      "values": [
+        18,
+        18,
+        14,
+        15,
+        16,
+        20,
+        21,
+        15
+      ]
+    },
+    {
+      "a": "Fig. 2f",
+      "a_range": "A3:A14",
+      "b": "Suppl. Fig. 3C",
+      "b_range": "A4:A15",
+      "assay": "Fear conditioning: training",
+      "a_label": "6 mo, Camk2a-Cre",
+      "b_label": "Camk2a-tTA",
+      "n": 12,
+      "equal": 12,
+      "values": [
+        34.1,
+        21,
+        24.4,
+        22.7,
+        30.2,
+        31.6,
+        31.2,
+        28.9,
+        25.6,
+        22,
+        6.2,
+        19.9
+      ]
+    },
+    {
+      "a": "Fig. 2g",
+      "a_range": "A3:A12",
+      "b": "Suppl. Fig. 3D",
+      "b_range": "A4:A13",
+      "assay": "Fear conditioning: contextual",
+      "a_label": "6 mo, Camk2a-Cre",
+      "b_label": "Camk2a-tTA",
+      "n": 10,
+      "equal": 10,
+      "values": [
+        74.7,
+        48.8,
+        82.9,
+        60.4,
+        77.3,
+        70.8,
+        70.1,
+        57.4,
+        76.4,
+        82
+      ]
+    },
+    {
+      "a": "Fig. 2h",
+      "a_range": "A3:A14",
+      "b": "Suppl. Fig. 3E",
+      "b_range": "A4:A15",
+      "assay": "Fear conditioning: cued",
+      "a_label": "6 mo, Camk2a-Cre",
+      "b_label": "Camk2a-tTA",
+      "n": 12,
+      "equal": 12,
+      "values": [
+        49.21,
+        58.8,
+        47.1,
+        60.2,
+        31.9,
+        38.7,
+        42.9,
+        86.7,
+        73.3,
+        52.5,
+        22.5,
+        31.8
+      ]
+    }
+  ],
+  "ymaze": {
+    "groups": [
+      {
+        "sheet": "Figure 2_D",
+        "col": "A",
+        "ok": 4,
+        "n": 20
+      },
+      {
+        "sheet": "Figure 2_D",
+        "col": "B",
+        "ok": 1,
+        "n": 19
+      },
+      {
+        "sheet": "Figure 2_D",
+        "col": "C",
+        "ok": 16,
+        "n": 16
+      },
+      {
+        "sheet": "Figure 2_D",
+        "col": "E",
+        "ok": 12,
+        "n": 12
+      },
+      {
+        "sheet": "Figure 2_D",
+        "col": "F",
+        "ok": 10,
+        "n": 11
+      },
+      {
+        "sheet": "Figure 2_D",
+        "col": "G",
+        "ok": 10,
+        "n": 10
+      },
+      {
+        "sheet": "Figure 2_D",
+        "col": "I",
+        "ok": 12,
+        "n": 12
+      },
+      {
+        "sheet": "Figure 2_D",
+        "col": "J",
+        "ok": 10,
+        "n": 10
+      },
+      {
+        "sheet": "Figure 2_D",
+        "col": "K",
+        "ok": 12,
+        "n": 12
+      },
+      {
+        "sheet": "Figure 3_D",
+        "col": "A",
+        "ok": 10,
+        "n": 10
+      },
+      {
+        "sheet": "Figure 3_D",
+        "col": "B",
+        "ok": 9,
+        "n": 9
+      },
+      {
+        "sheet": "Figure 3_D",
+        "col": "C",
+        "ok": 10,
+        "n": 10
+      },
+      {
+        "sheet": "Figure 3_D",
+        "col": "E",
+        "ok": 12,
+        "n": 12
+      },
+      {
+        "sheet": "Figure 3_D",
+        "col": "F",
+        "ok": 10,
+        "n": 10
+      },
+      {
+        "sheet": "Figure 3_D",
+        "col": "G",
+        "ok": 11,
+        "n": 11
+      },
+      {
+        "sheet": "Figure 3_D",
+        "col": "I",
+        "ok": 5,
+        "n": 12
+      },
+      {
+        "sheet": "Figure 3_D",
+        "col": "J",
+        "ok": 10,
+        "n": 10
+      },
+      {
+        "sheet": "Figure 3_D",
+        "col": "K",
+        "ok": 10,
+        "n": 10
+      },
+      {
+        "sheet": "Supplementary Figure 2_D",
+        "col": "A",
+        "ok": 7,
+        "n": 7
+      },
+      {
+        "sheet": "Supplementary Figure 2_D",
+        "col": "B",
+        "ok": 7,
+        "n": 7
+      },
+      {
+        "sheet": "Supplementary Figure 2_D",
+        "col": "C",
+        "ok": 7,
+        "n": 7
+      },
+      {
+        "sheet": "Supplementary Figure 3_A",
+        "col": "A",
+        "ok": 2,
+        "n": 10
+      },
+      {
+        "sheet": "Supplementary Figure 3_A",
+        "col": "B",
+        "ok": 6,
+        "n": 6
+      }
+    ],
+    "total": 253,
+    "ok": 203,
+    "inconsistent_groups": [
+      "Figure 2_D:A",
+      "Figure 2_D:B",
+      "Figure 2_D:F",
+      "Figure 3_D:I",
+      "Supplementary Figure 3_A:A"
+    ]
+  },
+  "paired_fit": 10,
+  "traces": [
+    {
+      "sheet": "Figure 1_K",
+      "col": "C",
+      "label": "Con + Ad-NCLX",
+      "a": [
+        2708,
+        2809
+      ],
+      "b": [
+        3010,
+        3111
+      ],
+      "n": 102,
+      "equal": 102,
+      "distinct": 102,
+      "time_a": [
+        902.277,
+        935.95
+      ],
+      "time_b": [
+        1002.96,
+        1036.64
+      ]
+    },
+    {
+      "sheet": "Figure 5_A",
+      "col": "C",
+      "label": "3xTg-AD x Camk2a-Cre",
+      "a": [
+        129,
+        184
+      ],
+      "b": [
+        185,
+        240
+      ],
+      "n": 56,
+      "equal": 56,
+      "distinct": 28,
+      "time_a": [
+        444.894,
+        637.403
+      ],
+      "time_b": [
+        640.889,
+        833.302
+      ]
+    },
+    {
+      "sheet": "Figure 5_C",
+      "col": "B",
+      "label": "Camk2a-tTA",
+      "a": [
+        101,
+        156
+      ],
+      "b": [
+        129,
+        184
+      ],
+      "n": 56,
+      "equal": 56,
+      "distinct": 28,
+      "time_a": [
+        346.83,
+        539.379
+      ],
+      "time_b": [
+        444.894,
+        637.403
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "sheet": "Figure 1_K",
+      "col": "B",
+      "label": "Con",
+      "n": 3585,
+      "repeated": 0,
+      "percent": 0.0,
+      "distinct": 3511
+    },
+    {
+      "sheet": "Figure 1_K",
+      "col": "C",
+      "label": "Con + Ad-NCLX",
+      "n": 3585,
+      "repeated": 602,
+      "percent": 16.792189679218968,
+      "distinct": 2859
+    },
+    {
+      "sheet": "Figure 1_K",
+      "col": "D",
+      "label": "APPswe",
+      "n": 3585,
+      "repeated": 0,
+      "percent": 0.0,
+      "distinct": 3495
+    },
+    {
+      "sheet": "Figure 1_K",
+      "col": "E",
+      "label": "APPswe+ Ad-NCLX",
+      "n": 3585,
+      "repeated": 0,
+      "percent": 0.0,
+      "distinct": 3519
+    },
+    {
+      "sheet": "Figure 5_A",
+      "col": "B",
+      "label": "Camk2a-Cre",
+      "n": 509,
+      "repeated": 104,
+      "percent": 20.43222003929273,
+      "distinct": 355
+    },
+    {
+      "sheet": "Figure 5_A",
+      "col": "C",
+      "label": "3xTg-AD x Camk2a-Cre",
+      "n": 513,
+      "repeated": 208,
+      "percent": 40.5458089668616,
+      "distinct": 284
+    },
+    {
+      "sheet": "Figure 5_A",
+      "col": "D",
+      "label": "3xTg-AD x NCLXfl/flx Camk2a-Cre",
+      "n": 513,
+      "repeated": 0,
+      "percent": 0.0,
+      "distinct": 479
+    },
+    {
+      "sheet": "Figure 5_C",
+      "col": "B",
+      "label": "Camk2a-tTA",
+      "n": 513,
+      "repeated": 56,
+      "percent": 10.916179337231968,
+      "distinct": 407
+    },
+    {
+      "sheet": "Figure 5_C",
+      "col": "C",
+      "label": "3xTg-AD x Camk2a-tTA",
+      "n": 513,
+      "repeated": 216,
+      "percent": 42.10526315789474,
+      "distinct": 281
+    },
+    {
+      "sheet": "Figure 5_C",
+      "col": "D",
+      "label": "3x-Tg-AD x TRE-NCLX x Camk2a-tTA",
+      "n": 513,
+      "repeated": 99,
+      "percent": 19.29824561403509,
+      "distinct": 340
+    }
+  ],
+  "published_behavior": [
+    {
+      "panel": "Fig. 3e",
+      "col": "A",
+      "n": 10,
+      "max_abs_diff": 0.011849031356085504,
+      "source_mean": 17.6,
+      "published_mean": 17.59969847813027
+    },
+    {
+      "panel": "Fig. 3e",
+      "col": "E",
+      "n": 12,
+      "max_abs_diff": 0.016521791447649647,
+      "source_mean": 13.083333333333334,
+      "published_mean": 13.088822635344593
+    },
+    {
+      "panel": "Fig. 3e",
+      "col": "I",
+      "n": 12,
+      "max_abs_diff": 0.016521791447649647,
+      "source_mean": 13.083333333333334,
+      "published_mean": 13.088822635344593
+    },
+    {
+      "panel": "Fig. 3d",
+      "col": "A",
+      "n": 10,
+      "max_abs_diff": 0.0822278471222262,
+      "source_mean": 73.73686599999999,
+      "published_mean": 73.72606074974506
+    },
+    {
+      "panel": "Fig. 3d",
+      "col": "E",
+      "n": 12,
+      "max_abs_diff": 0.07640074346871017,
+      "source_mean": 68.58592,
+      "published_mean": 68.57256972666654
+    },
+    {
+      "panel": "Fig. 3d",
+      "col": "I",
+      "n": 12,
+      "max_abs_diff": 0.06621056819093951,
+      "source_mean": 68.13661833333335,
+      "published_mean": 68.11837989726394
+    },
+    {
+      "panel": "Fig. 2d",
+      "col": "A",
+      "n": 20,
+      "max_abs_diff": 0.0975307895938684,
+      "source_mean": 66.23464949999999,
+      "published_mean": 66.22088500087219
+    }
+  ],
+  "published_traces": [
+    {
+      "sheet": "Figure 1_K",
+      "col": "C",
+      "pdf_points": 2368,
+      "correlation": 0.993597009824442,
+      "median_abs_diff": 0.04475699813959377,
+      "p95_abs_diff": 0.24212083945463075,
+      "matches": true
+    },
+    {
+      "sheet": "Figure 5_A",
+      "col": "C",
+      "pdf_points": 485,
+      "correlation": 0.9998031891443315,
+      "median_abs_diff": 0.003018138317507746,
+      "p95_abs_diff": 0.018061752458463906,
+      "matches": true
+    },
+    {
+      "sheet": "Figure 5_C",
+      "col": "B",
+      "pdf_points": 510,
+      "correlation": 0.75085024566217,
+      "median_abs_diff": 0.07041508108168631,
+      "p95_abs_diff": 0.31980685823865673,
+      "matches": false
+    }
+  ]
+}
